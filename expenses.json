@@ -1,0 +1,16 @@
+[
+  {
+    "id": "542fb99f-a860-4d91-b1ea-8e7afd92126a",
+    "title": "Lunch",
+    "amount": 2500,
+    "category": "Food",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "14c9d13b-2fb5-4d50-8bcb-54ea4324a6b3",
+    "title": "Dress",
+    "amount": 2500,
+    "category": "Shoping",
+    "date": "2026-08-01"
+  }
+]
